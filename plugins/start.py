@@ -26,7 +26,6 @@ Message.reply_text = _auto_disable_preview(Message.reply_text)
 Message.reply = _auto_disable_preview(Message.reply)
 # ──────────────────────────────────────────────────────────────────────────
 
-
 async def schedule_dynamic_deletion(client: Client, chat_id: int, media_messages: list, banner_msg: Message, transfer_link: str):
     deletion_seconds = getattr(client, 'auto_del', 1800)
     await asyncio.sleep(deletion_seconds)
@@ -268,26 +267,11 @@ async def deliver_files_routing(client, message, base64_string, original_payload
     if media_messages:
         auto_del_seconds = getattr(client, 'auto_del', 1800)
         readable_time = humanize.naturaldelta(auto_del_seconds)
-        warning_banner_text = (
-            f'⚠️ This File is deleting automatically in <a href="https://t.me/{client.username}">{readable_time}...</a> Forward in your Saved Messages..!'
-        )
-            try:
-            try:
-                banner_msg = await client.send_message(
-                    chat_id=chat_target,
-                    text=warning_banner_text,
-                    disable_web_page_preview=True,
-                    reply_to_message_id=media_messages[-1].id
-                )
-            except TypeError:
-                banner_msg = await client.send_message(
-                    chat_id=chat_target,
-                    text=warning_banner_text,
-                    disable_web_page_preview=True
-                )
+        warning_banner_text = f'<b>⚠️ This File is deleting automatically in <a href="https://t.me/{client.username}">{readable_time}...</a> Forward in your Saved Messages..!</b>'
+        try:
+            banner_msg = await client.send_message(chat_id=chat_target, text=warning_banner_text)
             transfer_link = original_payload
             asyncio.create_task(schedule_dynamic_deletion(client=client, chat_id=chat_target, media_messages=media_messages, banner_msg=banner_msg, transfer_link=transfer_link))
         except Exception:
             pass
     return
-            
