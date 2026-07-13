@@ -270,7 +270,8 @@ async def deliver_files_routing(client, message, base64_string, original_payload
         readable_time = humanize.naturaldelta(auto_del_seconds)
         warning_banner_text = (
             f'⚠️ This File is deleting automatically in <a href="https://t.me/{client.username}">{readable_time}...</a> Forward in your Saved Messages..!'
-        try:
+        )
+            try:
             try:
                 banner_msg = await client.send_message(
                     chat_id=chat_target,
