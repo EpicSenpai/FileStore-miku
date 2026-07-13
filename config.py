@@ -77,13 +77,7 @@ AUTO_DEL = 1800
 MESSAGES = {
     "START": "<b><blockquote>›› ʜᴇʏ {mention} ~ </blockquote> <blockquote>ᴛɪᴍᴇ ᴅɪᴅɴ'ᴛ ʜᴇᴀʟ ᴇᴠᴇʀʏᴛʜɪɴɢ — ɪᴛ ᴊᴜꜱᴛ ᴛᴀᴜɢʜᴛ ᴍᴇ ʜᴏᴡ ᴛᴏ ᴄᴀʀʀʏ ᴛʜᴇ ᴡᴇɪɢʜᴛ ᴡɪᴛʜ ɢʀᴀᴄᴇ.</blockquote></b>",
     "FSUB": "<b><blockquote>›› ʜᴇʏ 🫧 ~</blockquote> ‼️ ʏᴏᴜʀ ꜰɪʟᴇ ɪs ʀᴇᴀᴅʏ! ᴋɪɴᴅʟʏ ᴊᴏɪɴ ᴏᴜʀ ᴄʜᴀɴɴᴇʟ ᴛᴏ ɢᴇᴛ ᴀᴄᴄᴇss.</b>",
-    "ABOUT": "<b>✦ ᴍʏ ɴᴀᴍᴇ: Mɪᴋᴜ ❄️ <blockquote expandable>›› ᴄᴏᴍᴍᴜɴɪᴛʏ: <a href='https://t.me/SenVerse'>Sᴇɴᴘᴀɪ'ꜱ Vᴇʀꜱᴇ</a>
-›› ᴜᴘᴅᴀᴛᴇs ᴄʜᴀɴɴᴇʟ: <a href='https://t.me/AuraTube'>Cʟɪᴄᴋ Hᴇʀᴇ</a>
-›› ᴏᴡɴᴇʀ: @EpicSenpai
-›› ʟᴀɴɢᴜᴀɢᴇ: <a href='https://docs.python.org/'>Pʏᴛʜᴏɴ 3</a>
-›› ʟɪʙʀᴀʀʏ: <a href='https://docs.pyrogram.org/'>Pʏʀᴏɢʀᴀᴍ ᴠ2</a>
-›› ᴅᴀᴛᴀʙᴀsᴇ: <a href='https://www.mongodb.com/docs/'>Mᴏɴɢᴏ ᴅʙ</a>
-›› ᴅᴇᴠᴇʟᴏᴘᴇʀ: <a href='https://t.me/SenFlux'>Cʟɪᴄᴋ Hᴇʀᴇ</a></blockquote></b>",
+    "ABOUT": "<b>✦ ᴍʏ ɴᴀᴍᴇ: Mɪᴋᴜ ❄️ <blockquote expandable>›› ᴄᴏᴍᴍᴜɴɪᴛʏ: <a href='https://t.me/SenVerse'>Sᴇɴᴘᴀɪ'ꜱ Vᴇʀꜱᴇ</a>\n›› ᴜᴘᴅᴀᴛᴇs ᴄʜᴀɴɴᴇʟ: <a href='https://t.me/AuraTube'>Cʟɪᴄᴋ Hᴇʀᴇ</a>\n›› ᴏᴡɴᴇʀ: @EpicSenpai\n›› ʟᴀɴɢᴜᴀɢᴇ: <a href='https://docs.python.org/'>Pʏᴛʜᴏɴ 3</a>\n›› ʟɪʙʀᴀʀʏ: <a href='https://docs.pyrogram.org/'>Pʏʀᴏɢʀᴀᴍ ᴠ2</a>\n›› ᴅᴀᴛᴀʙᴀsᴇ: <a href='https://www.mongodb.com/docs/'>Mᴏɴɢᴏ ᴅʙ</a>\n›› ᴅᴇᴠᴇʟᴏᴘᴇʀ: <a href='https://t.me/SenFlux'>Cʟɪᴄᴋ Hᴇʀᴇ</a></blockquote></b>",",
     "REPLY": "", 
     "SHORT_MSG": "<b><blockquote>✦ ʜᴇʏ {user_mention} ~</blockquote> ‼️ ɢᴇᴛ ᴀʟʟ ꜰɪʟᴇs ɪɴ ᴀ sɪɴɢʟᴇ ʟɪɴᴋ ‼️\n\n⌂ ʏᴏᴜʀ ʟɪɴᴋ ɪs ʀᴇᴀᴅʏ, ᴋɪɴᴅʟʏ ᴄʟɪᴄᴋ ᴏɴ ᴏᴘᴇɴ ʟɪɴᴋ ʙᴜᴛᴛᴏɴ..</b>",
     "START_PHOTO": "https://litter.catbox.moe/kccsw7.jpg",
